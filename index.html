@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>Hifza Khan | Computer Science Graduate</title>
+<meta name="claude:search" content="Personal portfolio website of Hifza Khan, a 2026 BSCS graduate from Sukkur, Pakistan. Premium dark design with aurora gradients, glass navigation, bento grid, spotlight cards and animated borders. Shows deep learning and web projects, internships, skills and contact details, like a modern developer portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+@property --angle{syntax:"<angle>";initial-value:0deg;inherits:false}
+:root{--bg:#07060d;--surface:rgba(255,255,255,.04);--surface2:rgba(255,255,255,.07);--text:#f4f3fb;--muted:#9a98b3;--line:rgba(255,255,255,.1);--a1:#8b5cf6;--a2:#ec4899;--a3:#22d3ee;--grad:linear-gradient(120deg,var(--a3),var(--a1) 45%,var(--a2));--glow:rgba(139,92,246,.35);--nav:rgba(20,18,32,.6);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#f7f6fb;--surface:rgba(255,255,255,.7);--surface2:#fff;--text:#14122b;--muted:#625f7c;--line:rgba(20,18,43,.1);--a1:#6d3df0;--a2:#d6338a;--a3:#0891b2;--glow:rgba(109,61,240,.25);--nav:rgba(255,255,255,.7);color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(90px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-style:italic}
+.gt{background:var(--grad);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+@keyframes flow{to{background-position:200% 0}}
+/* progress */
+.bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--grad);transform-origin:0 50%;transform:scaleX(0);z-index:70}
+@supports(animation-timeline:scroll()){.bar{animation:grow linear both;animation-timeline:scroll(root)}@keyframes grow{to{transform:scaleX(1)}}}
+/* aurora */
+.aurora{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.5;animation:drift 18s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:560px;height:560px;background:var(--a1);top:-180px;left:-120px}
+.aurora i:nth-child(2){width:480px;height:480px;background:var(--a2);top:20%;right:-160px;animation-delay:-6s;opacity:.32}
+.aurora i:nth-child(3){width:420px;height:420px;background:var(--a3);bottom:-160px;left:30%;animation-delay:-12s;opacity:.25}
+:root[data-theme="light"] .aurora i{opacity:.22}
+@keyframes drift{to{transform:translate(70px,50px) scale(1.15)}}
+/* nav */
+nav{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:6px;padding:7px 8px;border-radius:99px;background:var(--nav);border:1px solid var(--line);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 10px 40px -10px rgba(0,0,0,.5);max-width:calc(100% - 20px)}
+nav a,nav button{padding:8px 15px;border-radius:99px;font-size:13.5px;font-weight:500;color:var(--muted);transition:.2s;background:none;border:0;cursor:pointer;font-family:inherit;white-space:nowrap}
+nav a:hover,nav button:hover{color:var(--text);background:var(--surface2)}
+nav .cta-n{background:var(--text);color:var(--bg)}
+nav .cta-n:hover{background:var(--text);color:var(--bg);opacity:.85}
+@media(max-width:640px){nav a.h{display:none}}
+/* hero */
+header{position:relative;z-index:2;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:130px 0 60px}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 16px 7px 12px;border-radius:99px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:500;color:var(--muted);backdrop-filter:blur(10px)}
+.pill b{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+h1{font-size:clamp(34px,6.5vw,72px);line-height:1.02;letter-spacing:-.04em;font-weight:600;margin:24px 0 22px}
+h1 .serif{letter-spacing:-.02em;font-size:1.08em}
+.lead{font-size:clamp(15px,1.8vw,18px);color:var(--muted);max-width:560px;margin:0 0 32px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:99px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--surface);backdrop-filter:blur(10px);transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 34px -10px var(--glow)}
+.btn.p{background:var(--text);color:var(--bg);border-color:transparent}
+.meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:56px;padding-top:28px;border-top:1px solid var(--line)}
+.meta div{font-size:13px;color:var(--muted)}
+.meta b{display:block;font-size:19px;color:var(--text);font-weight:600;letter-spacing:-.02em}
+/* marquee */
+.mq{position:relative;z-index:2;overflow:hidden;border-block:1px solid var(--line);padding:18px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mq div{display:flex;gap:44px;width:max-content;animation:scroll 32s linear infinite}
+.mq span{font-size:15px;font-weight:500;color:var(--muted);white-space:nowrap;display:flex;align-items:center;gap:44px}
+.mq span::after{content:"✦";color:var(--a1)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* sections */
+section{position:relative;z-index:2;padding:110px 0 20px}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--a3);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+h2{font-size:clamp(32px,5.5vw,58px);line-height:1.05;letter-spacing:-.035em;margin:0 0 18px;font-weight:600}
+h2 .serif{font-size:1.1em;letter-spacing:-.01em}
+.intro{color:var(--muted);max-width:560px;margin:0 0 48px;font-size:17px}
+/* bento + spotlight */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.cell{position:relative;border-radius:26px;padding:30px;background:var(--surface);border:1px solid var(--line);overflow:hidden;backdrop-filter:blur(14px);transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.cell::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),var(--glow),transparent 60%);opacity:0;transition:opacity .35s;pointer-events:none}
+.cell:hover{transform:translateY(-5px);border-color:rgba(139,92,246,.5)}
+.cell:hover::before{opacity:1}
+.cell>*{position:relative}
+.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}
+@media(max-width:860px){.s2,.s3,.s4{grid-column:span 6}.bento{gap:14px}section{padding-top:80px}}
+.cell h3{margin:0 0 10px;font-size:20px;letter-spacing:-.02em;line-height:1.25}
+.cell p{margin:0 0 18px;color:var(--muted);font-size:15px}
+.cell p:last-child{margin-bottom:0}
+.big{font-size:clamp(44px,6vw,72px);font-weight:600;letter-spacing:-.05em;line-height:1}
+.lbl{font-size:13.5px;color:var(--muted);margin-top:6px}
+.idx{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--grad);color:#fff;font-weight:700;font-size:14px;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:5px 13px;border-radius:99px;border:1px solid var(--line);background:var(--surface);font-size:12.5px;font-weight:500;color:var(--text)}
+.about-t{font-size:clamp(18px,2.2vw,23px);line-height:1.55;letter-spacing:-.015em;color:var(--text)!important}
+.about-t span{color:var(--muted)}
+/* timeline */
+.tl{position:relative;display:grid;gap:16px;padding-left:36px}
+.tl::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:var(--grad);opacity:.6;border-radius:2px}
+.tl .cell{padding:26px 30px}
+.tl .cell::after{content:"";position:absolute;left:-35px;top:34px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--a1);box-shadow:0 0 18px var(--glow)}
+.when{font-size:13px;font-weight:600;color:var(--a3);margin-bottom:6px}
+.org{color:var(--muted);font-size:14.5px;margin:2px 0 10px}
+/* animated border cta */
+.cta{position:relative;text-align:center;padding:90px 24px;border-radius:34px;background:var(--surface);backdrop-filter:blur(16px);isolation:isolate;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--angle),transparent 0,var(--a1) 20%,var(--a2) 40%,transparent 60%,var(--a3) 80%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 6s linear infinite;z-index:-1}
+@keyframes spin{to{--angle:360deg}}
+.cta h2{font-size:clamp(36px,7vw,76px)}
+.cta p{color:var(--muted);max-width:480px;margin:0 auto 34px}
+footer{position:relative;z-index:2;padding:70px 0 56px;text-align:center;color:var(--muted);font-size:14px}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);filter:blur(6px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1),filter .9s}
+.rv.in{opacity:1;transform:none;filter:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none;filter:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<div class="aurora"><i></i><i></i><i></i></div>
+
+<nav>
+<a class="h" href="#about">About</a><a class="h" href="#projects">Projects</a><a class="h" href="#experience">Experience</a><a class="h" href="#skills">Skills</a>
+<button id="tg" aria-label="Toggle light and dark theme">◐</button>
+<a class="cta-n" href="mailto:hifzakhan0423@gmail.com">Let’s talk</a>
+</nav>
+
+<header id="top"><div class="wrap">
+<span class="pill"><b></b>Available for new opportunities</span>
+<h1>Hifza Khan.<br><span class="gt">AI &amp; web</span> <span class="serif">developer</span></h1>
+<p class="lead">Computer Science graduate from Sukkur. I build deep learning models and production-style web apps, from deepfake detection to government service platforms.</p>
+<div class="btns"><a class="btn p" href="#projects">Explore my work →</a><a class="btn" href="mailto:hifzakhan0423@gmail.com">Email me</a></div>
+<div class="meta">
+<div><b>3.8</b>CGPA</div><div><b>BSCS ’26</b>BNBWU Sukkur</div><div><b>2</b>Internships</div><div><b>4</b>Featured projects</div>
+</div>
+</div></header>
+
+<div class="mq"><div>
+<span>Python</span><span>TensorFlow</span><span>Keras</span><span>FastAPI</span><span>SQLite</span><span>JavaScript</span><span>Deep Learning</span><span>Software Testing</span><span>Cloud Computing</span><span>UI/UX</span>
+<span>Python</span><span>TensorFlow</span><span>Keras</span><span>FastAPI</span><span>SQLite</span><span>JavaScript</span><span>Deep Learning</span><span>Software Testing</span><span>Cloud Computing</span><span>UI/UX</span>
+</div></div>
+
+<section id="about"><div class="wrap">
+<div class="eyebrow rv">About</div>
+<div class="bento">
+<div class="cell s4 rv"><p class="about-t">I’m a <span class="serif" style="font-size:1.15em">curious engineer</span> with a CGPA of 3.8 from Begum Nusrat Bhutto Women University. <span>My coursework spans software engineering, testing, operating systems, distributed and cloud computing, and I’ve built real projects with public-sector offices in Sukkur. Now I’m looking for an IT, software or AI role where I can keep learning and ship work people use.</span></p></div>
+<div class="cell s2 rv"><div class="big gt">3.8</div><div class="lbl">Cumulative GPA</div><p style="margin-top:22px">BS Computer Science, graduated 2026.</p></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="eyebrow rv">Selected work</div>
+<h2 class="rv">Projects I’m <span class="serif gt">proud of</span></h2>
+<p class="intro rv">Machine learning research and production-style web applications.</p>
+<div class="bento">
+<div class="cell s4 rv"><div class="idx">01</div><h3>Deepfake Detection, Final Year Project</h3>
+<p>A deepfake detector built on a fine-tuned pretrained EfficientNet backbone with a frequency-attention module, delivered through a public web app with user accounts, scan history, a dashboard and downloadable reports.</p>
+<div class="chips"><span class="chip">Python</span><span class="chip">EfficientNet</span><span class="chip">Grad-CAM</span><span class="chip">Web app</span></div></div>
+<div class="cell s2 rv"><div class="idx">02</div><h3>Satellite Land Use Classification</h3>
+<p>EuroSAT image classification with MobileNetV2 transfer learning, a full EDA notebook and a written report.</p>
+<div class="chips"><span class="chip">TensorFlow</span><span class="chip">Colab</span></div></div>
+<div class="cell s2 rv"><div class="idx">03</div><h3>Signature Verification</h3>
+<p>Distinguishing genuine signatures from forgeries using the CEDAR dataset.</p>
+<div class="chips"><span class="chip">Python</span><span class="chip">Deep learning</span></div></div>
+<div class="cell s4 rv"><div class="idx">04</div><h3>Sukkur District Administration Website</h3>
+<p>A bilingual, dynamic government website with complaint and appointment management, an admin dashboard and an embedded SQLite database, built during my internship at the Deputy Commissioner office.</p>
+<div class="chips"><span class="chip">HTML/CSS/JS</span><span class="chip">SQLite</span><span class="chip">FastAPI</span><span class="chip">Bilingual</span></div></div>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="eyebrow rv">Journey</div>
+<h2 class="rv">Experience &amp; <span class="serif gt">education</span></h2>
+<p class="intro rv">Internships in public-sector offices, plus a degree focused on core computer science.</p>
+<div class="tl">
+<div class="cell rv"><div class="when">Jul 2026 – Aug 2026</div><h3>Intern</h3><div class="org">Sukkur District Administration</div>
+<p>Developed the district’s dynamic website, drafted official documents in Urdu and English, and prepared data visualizations and presentations for statistical reporting.</p></div>
+<div class="cell rv"><div class="when">Jan 2026 – Feb 2026</div><h3>Intern</h3><div class="org">ISPR (Inter-Services Public Relations)</div>
+<p>Handled communication tasks and supported day-to-day office work in a professional, deadline-driven environment.</p></div>
+<div class="cell rv"><div class="when">Graduated 2026</div><h3>BS Computer Science</h3><div class="org">Begum Nusrat Bhutto Women University, Sukkur</div>
+<p>CGPA 3.8. Software engineering, software testing, operating systems, parallel and distributed computing, cloud computing.</p></div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="eyebrow rv">Toolbox</div>
+<h2 class="rv">Skills &amp; <span class="serif gt">strengths</span></h2>
+<p class="intro rv">Technologies I use across projects.</p>
+<div class="bento">
+<div class="cell s3 rv"><h3>Programming &amp; Web</h3><div class="chips"><span class="chip">Python</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">FastAPI</span><span class="chip">SQLite</span></div></div>
+<div class="cell s3 rv"><h3>AI &amp; Data</h3><div class="chips"><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">Transfer learning</span><span class="chip">EDA</span><span class="chip">Data visualization</span></div></div>
+<div class="cell s3 rv"><h3>Computer Science</h3><div class="chips"><span class="chip">Software testing</span><span class="chip">Operating systems</span><span class="chip">Cloud computing</span><span class="chip">Distributed computing</span></div></div>
+<div class="cell s3 rv"><h3>Professional</h3><div class="chips"><span class="chip">UI/UX &amp; branding</span><span class="chip">Official correspondence</span><span class="chip">PowerPoint</span><span class="chip">Urdu &amp; English</span></div></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="cta rv">
+<div class="eyebrow" style="justify-content:center">Contact</div>
+<h2>Let’s build something <span class="serif gt">great</span></h2>
+<p>I’m looking for a role where I can contribute from day one and keep growing. Open to on-site and remote opportunities.</p>
+<a class="btn p" href="mailto:hifzakhan0423@gmail.com">hifzakhan0423@gmail.com →</a>
+</div>
+</div></section>
+
+<footer>© 2026 Hifza Khan · Sukkur, Pakistan</footer>
+
+<script>
+(function(){
+var els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')})}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});els.forEach(function(e){io.observe(e)})}
+document.querySelectorAll('.cell').forEach(function(c){c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px')})});
+var root=document.documentElement;
+document.getElementById('tg').addEventListener('click',function(){root.setAttribute('data-theme',root.getAttribute('data-theme')==='dark'?'light':'dark')});
+})();
+</script>
+</body>
+</html>
